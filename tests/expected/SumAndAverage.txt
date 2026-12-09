@@ -1,0 +1,5 @@
+Num1 is 10
+Num2 is 20
+Num3 is 30
+Sum 3 numbers is 60
+Average is 20

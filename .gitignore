@@ -1,0 +1,9 @@
+# PLY membuat ulang file ini setiap parser dibangun
+parsetab.py
+parser.out
+parselog.txt
+
+__pycache__/
+*.pyc
+.venv/
+venv/
