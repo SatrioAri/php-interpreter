@@ -16,13 +16,23 @@ pip install -r requirements.txt
 python php.py tests/programs/hello.php
 ```
 
+Untuk demo per tahap, tambahkan salah satu flag ini:
+
+```
+python php.py --tokens tests/programs/hello.php
+python php.py --ast tests/programs/hello.php
+```
+
+`--tokens` berhenti setelah lexer, `--ast` berhenti setelah parser.
+
 ## Tes
 
 ```
+python -m unittest discover -s tests
 python tests/run_tests.py
 ```
 
-Runner menjalankan 4 program dari slide dosen di `tests/programs/` dan membandingkan output-nya dengan `tests/expected/`. Semua harus `PASS` sebelum merge ke `main`.
+Perintah pertama menjalankan unit test lexer dan CLI. Perintah kedua menjalankan 4 program dari slide dosen di `tests/programs/` dan membandingkan output-nya dengan `tests/expected/`. Semua harus lulus sebelum merge ke `main`.
 
 ## Pembagian tugas
 
