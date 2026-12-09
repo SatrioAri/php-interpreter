@@ -16,6 +16,8 @@ source (.php)  ->  phplex.py  ->  tokens  ->  phpparse.py  ->  AST  ->  phpinter
 | `phpparse.py` | `parse(source: str) -> tuple \| None` (mengembalikan `None` kalau ada syntax error) | `php.py`, `app.py` |
 | `phpinterp.py` | `run(ast: tuple, out=sys.stdout) -> None` | `php.py`, `app.py` |
 
+`parse` wajib mengatur `phplex.lexer.lineno = 1` sebelum mulai. Objek `lexer` dipakai ulang di setiap panggilan, jadi tanpa reset nomor baris di pesan error akan terus bertambah saat GUI memanggil `parse` berkali-kali.
+
 `run` menulis ke `out`, bukan langsung `print`. GUI mengirim `io.StringIO()` sebagai `out` supaya output bisa ditampilkan di layar.
 
 ## 2. Token
