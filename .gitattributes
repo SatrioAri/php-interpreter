@@ -1,0 +1,2 @@
+# Semua anggota menyimpan akhir baris LF, supaya diff tidak penuh perubahan CRLF dari Windows.
+* text=auto eol=lf

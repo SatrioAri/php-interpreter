@@ -48,7 +48,4 @@ Baca [CONTRACT.md](CONTRACT.md) dulu. Antarmuka antar modul ditetapkan di sana.
 
 ## Alur kerja Git
 
-1. Buat branch dari `main`: `git checkout -b feat/lexer`.
-2. Commit kecil dan sering. Push ke branch sendiri.
-3. Buka Pull Request ke `main`. Minimal 1 anggota lain review sebelum merge.
-4. Jangan commit `parsetab.py` atau `parser.out`. Keduanya sudah ada di `.gitignore`.
+Aturan branch, commit, review, dan tes ada di [CONTRIBUTING.md](CONTRIBUTING.md). Baca sebelum membuat branch pertama.
